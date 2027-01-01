@@ -15,6 +15,7 @@ concurrency:
 
 jobs:
   check:
+    if: ${{ github.repository == 'niustark/NotionNext' }}
     name: 对比 fork 与上游
     runs-on: ubuntu-latest
     steps:
